@@ -1,14 +1,12 @@
 ---
 layout: post
-title: No zap com César Lacerda
+title: No zap com César Lacerda: O novo disco, Gal Costa e a crise mundial
 date: 2026-12-1
 description: Segunda entrevista do projeto "No zap com", desenvolvido durante a pandemia.
 tags: jornalismo
 categories: jornalismo
 thumbnail: assets/img/Cesar_Foto1.png
 ---
-
-# No zap com César Lacerda: O novo disco, Gal Costa e a crise mundial
 
 César Lacerda é cantor, compositor e instrumentista. Mineiro, nascido em Diamantina, morou em Belo Horizonte, Rio de Janeiro e São Paulo, onde vive até hoje. Conheci a música de César em 2017, pouco antes do lançamento de *Tudo tudo tudo tudo* e ouvi esse disco muitas vezes durante aquele ano e até hoje acabo voltando para ele em alguns momentos. Valter Hugo Mãe descreveu que o disco é intimidade, para todas as pessoas, que escutou no telefone como se César ligasse só pra ele. Posso dizer que compartilho da experiência. Foi uma sorte poder conversar com ele para essa coluna.
 
@@ -34,11 +32,7 @@ Então, eu me lembro de compor umas canções quando criança, mas uma coisa bem
 
 Mas com 17 anos eu entro pra Universidade, começo a cursar Bacharelado em Flauta Transversal e aí eu me desligo um pouco dessa ideia da composição. Não que eu tenha deixado de compor, mas eu deixo um pouco de lado a composição e passo a encarar a possibilidade de me tornar um flautista. O fato é que não dá muito certo, porque eu volto a ter muito desejo de compor, volto a intuir que isso seria de fato o meu meio de vida, o meu modo de vida. Aí em 2011, lá no Rio de Janeiro já, eu monto uma banda, que são Elisio Freitas na guitarra, o Cláudio Lima na bateria e o Marcelo Comte no baixo. Com eles eu monto essa banda que vem a ser a banda que me acompanha na produção do *Porquê da voz* que é o meu disco de 2013, meu primeiro disco, que tem produção do Elisio Freitas. Esse é um disco que tem a participação de um monte de instrumentistas, se eu não me engano são quase 40 pessoas que participaram desse disco. E é isso, meu primeiro disco, 2013, *Porquê da voz*.
 
-<div class="row mt-3">
-    <div class="col-12">
-        {% include video.liquid path="https://www.youtube.com/watch?v=F4XQEJfHvak" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F4XQEJfHvak?si=UiEaYuM1h2lY7bEs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ***Agora, pulando um pouco no tempo e chegando numa questão que é quase uma curiosidade pessoal: no último álbum da Gal Costa (A pele do futuro) ela gravou uma canção tua com o Jorge Mautner. Qual é a sensação de ter uma canção gravada por Gal Costa, que é uma das maiores cantoras da música brasileira?***
 
@@ -46,11 +40,7 @@ Pois é, Lucas... Essa história é muito especial na minha trajetória. Não ap
 
 E aí, não bastasse tudo isso, é ainda uma parceria com o Jorge Mautner, que é um compositor, um filósofo, escritor, pensador muito instigante na vida nacional e pessoalmente também. Eu me lembro que eu conheci o Mautner por conta do Caetano [Veloso]. Aquele disco Eu não peço desculpa, que se eu não me engano é um disco de 2002, foi um disco que eu ouvi muito, fez muito sentido na minha vida naquele momento. E depois eu me apaixonei pela obra do Mautner, fui ler livros, fui ouvir discos, fui ver entrevistas. Aí quando surgiu, a convite do Marcus Preto, essa oportunidade de musicar o poema do Mautner pra fazer parte do disco da Gal, *A pele do futuro*, sendo um dueto com a Bethânia, tudo isso foi muito incrível, muito grandioso. E até hoje eu tenho um carinho realmente muito especial por essa canção, por esse momento, por esse encontro. Eu me sinto, de fato, a plateia, apesar da música ser minha. Eu me sinto como uma plateia, vibrando pela beleza daquelas vozes soando juntas.
 
-<div class="row mt-3">
-    <div class="col-12">
-        {% include video.liquid path="https://www.youtube.com/watch?v=WJiY1q3O3gs" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WJiY1q3O3gs?si=_XOuUz78nywhoaAU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ***Chegando ao hoje: como foi 2020 pra você? Apesar de ter sido um ano em que o mundo e as pessoas pararam, de alguma forma, foi uma ano muito intenso. Como foi pra você? O que você fez em 2020?***
 
@@ -60,11 +50,7 @@ Eu também lancei o clipe de *Isso também vai passar*, que é a canção que ab
 
 Enfim, chegou um momento que a coisa da pandemia foi pegando pra mim. Essa coisa de ficar muito tempo em casa. Já tem, por exemplo, um ano que eu não vejo os meus pais. Estou cumprindo a coisa da pandemia com muita veemência, no sentido de ficar em casa mesmo e tentar daqui de dentro mover as estruturas pra conseguir realizar as coisas. Então nesse processo de ficar em casa, em casa, em casa, eu fiz o meu disco. Que está agora, na sexta-feira, tá indo pra master. Ele tá pronto, eu to super feliz. É um disco bem interessante. Foi a primeira vez que eu produzi um disco meu. É um disco de música eletrônica. Digo eletrônica porque eu fiz o disco todo no telefone celular e, na verdade, não é um disco onde eu toco instrumentos. É um disco em que eu programei todos os instrumentos. Programei as linhas de baixo, os sintetizadores, os pianos, os arranjos de corda, as baterias, enfim. Então é isso, em breve tem disco! E lidar com essa grande questão que foi a pandemia, toda a ansiedade, todo o medo, a insegurança do futuro, então de alguma maneira eu consegui catalisar isso pra produção de um disco.
 
-<div class="row mt-3">
-    <div class="col-12">
-        {% include video.liquid path="https://www.youtube.com/watch?v=6LqOYWxVWus" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6LqOYWxVWus?si=V1vfldapfX-ZNMYH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ***O disco novo já tem uma projeção de data de lançamento?***
 
