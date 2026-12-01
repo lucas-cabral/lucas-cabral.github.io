@@ -1,7 +1,7 @@
 ---
 layout: post
 title: No zap com Babim
-date: 2026-12-01
+date: 2026-12-1
 description: Primeira entrevista do projeto "No zap com", desenvolvido durante a pandemia.
 tags: jornalismo
 categories: jornalismo
