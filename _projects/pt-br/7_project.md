@@ -4,7 +4,7 @@ title: LocalJor no Instagram
 description: Criação de identidade para a presença digital do projeto de pesquisa LocalJor
 importance: 1
 category: work
-thumbnail: assets/img/9.jpg
+img: assets/img/post1-1.png
 images:
   compare: true
   slider: true
