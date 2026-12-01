@@ -497,9 +497,9 @@ ninja.data = [{
           description: "outro sem imagem",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/4_project/";
-            },},{id: "projects-projeto-5",
-          title: 'projeto 5',
-          description: "um projeto com imagem de fundo",
+            },},{id: "projects-eu-nem-vi-tempo-passar",
+          title: 'Eu nem vi tempo passar',
+          description: "Single com duas músicas!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/5_project/";
             },},{id: "projects-projeto-6",
