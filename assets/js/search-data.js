@@ -477,9 +477,9 @@ ninja.data = [{
             },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
           title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "Novidades",},{id: "projects-projeto-1",
-          title: 'projeto 1',
-          description: "com imagem de fundo",
+          section: "Novidades",},{id: "projects-no-zap-com",
+          title: 'No zap com...',
+          description: "Série de entrevistas sobre música",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-projeto-2",
