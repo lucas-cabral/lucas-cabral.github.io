@@ -41,11 +41,11 @@ Criei e mantive o Instagram do projeto de pesquisa LocalJor (Laborat√≥rio de Pr√
 
  <div class="col-md-4 mt-3 mt-md-0">
     <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" rewind="true">
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-1.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-2.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-3.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-4.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-5.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-1.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-4.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/post3-5.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     </swiper-container>
     <p class="text-center mt-2">Post 3</p>
   </div>
