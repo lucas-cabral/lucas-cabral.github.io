@@ -1,6 +1,6 @@
 ---
 layout: post
-title: No zap com César Lacerda: O novo disco, Gal Costa e a crise mundial
+title: No zap com César Lacerda - O novo disco, Gal Costa e a crise mundial
 date: 2026-12-1
 description: Segunda entrevista do projeto "No zap com", desenvolvido durante a pandemia.
 tags: jornalismo
