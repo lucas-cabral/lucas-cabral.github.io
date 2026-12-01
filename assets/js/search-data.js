@@ -507,9 +507,9 @@ ninja.data = [{
           description: "um projeto sem imagem",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
+            },},{id: "projects-localjor-no-instagram",
+          title: 'LocalJor no Instagram',
+          description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/7_project/";
             },},{id: "projects-project-8",
