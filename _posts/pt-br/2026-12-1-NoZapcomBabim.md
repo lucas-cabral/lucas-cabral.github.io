@@ -16,7 +16,11 @@ Babim é o projeto musical de Igor Andretti, estudante de psicologia e artista. 
 
 No festival, Igor cantou Fôlego, canção que está em seu álbum Cacharolete, uma de suas produções de 2020. No mesmo ano, Igor lançou o EP Dramalhão e foi selecionado no edital do 48º Fenata com o texto Carta de parir trovões. Nessa conversa, falamos sobre isso e mais um pouco.
 
-![/assets/img/Babim_Foto1.png](/assets/img/Babim_Foto1.png)
+<div class="row mt-3">
+    <div class="col-12">
+        {% include figure.liquid loading="eager" path="assets/img/Babim_Foto1.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 **Quem é Babim?**
 
@@ -37,7 +41,11 @@ A música, a psicologia e a literatura já foram mais sintonizadas na minha vida
 
 Já em questão com a literatura, especificamente, às vezes eu acho um refúgio. Embora menos, hoje, eu tento ler sempre que dá. Ler coisas fantásticas mesmo, coisas que não diretamente têm a ver com a vida real. Não muita coisa acadêmica, digamos assim. Coisas que me façam sair da realidade e esquecer um pouco isso tudo, além de “adiantar o fim” da pandemia. Em relação à música, eu estou ouvindo muito pouco. As músicas que eu toco são as minhas próprias, pra não esquecer.
 
-![/assets/img/Babim_Foto2.jpg](/assets/img/Babim_Foto2.jpg)
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6">
+        {% include figure.liquid loading="eager" path="assets/img/Babim_Foto2.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 **Em relação à pandemia, me parece que 2020 foi um ano relativamente produtivo pra ti. Você lançou o Dramalhão e o Cacharolete, foi selecionado no Fenata etc. Como tem sido a quarentena pra ti?**
 
@@ -47,7 +55,11 @@ O Fenata foi um desafio que eu resolvi aceitar. Me mandaram o edital e eu tinha 
 
 Você falando do Dramalhão eu até esqueci que ele foi feito em 2020 [risos], esse ano totalmente conturbado. Eu acho que eu esquecer desse fato vem da ideia de eu sentir que eu fazia pouco. Mas, realmente, olhando desse lado, 2020 foi um ano produtivo. Mas acho que só na questão da execução mesmo. Eu ainda tenho ideias e vontades de fazer muito mais, só que agora não é o momento.
 
-[https://www.youtube.com/watch?v=juJXKqPh-dg](https://www.youtube.com/watch?v=juJXKqPh-dg)
+<div class="row mt-3">
+    <div class="col-12">
+        {% include video.liquid path="https://www.youtube.com/embed/jNQXAC9IVRw" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 **E como foi gravar e produzir esses materiais sozinho?**
 
@@ -87,8 +99,12 @@ Eu acho que eu vou continuar fazendo música, se não pra sempre, por muito temp
 
 **Ouça Cacharolete de Babim no Spotify:**
 
-[https://open.spotify.com/album/76pLqww24Uf1iAKRDERJn7?si=4QHGhDM5SPyaUXrxABEsHQ](https://open.spotify.com/album/76pLqww24Uf1iAKRDERJn7?si=4QHGhDM5SPyaUXrxABEsHQ)](https://open.spotify.com/album/76pLqww24Uf1iAKRDERJn7?si=4QHGhDM5SPyaUXrxABEsHQ](https://open.spotify.com/album/76pLqww24Uf1iAKRDERJn7?si=4QHGhDM5SPyaUXrxABEsHQ))
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/76pLqww24Uf1iAKRDERJn7?utm_source=generator&si=c6de3a4cc2d94e34" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 **Você pode encontrar Babim no Instagram em @eubabim**
 
-![/assets/img/Babim_Foto3.png](/assets/img/Babim_Foto3.png)
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6">
+        {% include figure.liquid loading="eager" path="assets/img/Babim_Foto3.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
