@@ -492,9 +492,9 @@ ninja.data = [{
           description: "um projeto que redireciona pra outro website",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-projeto-4",
-          title: 'projeto 4',
-          description: "outro sem imagem",
+            },},{id: "projects-eletrolucas",
+          title: 'Eletrolucas',
+          description: "EP de música eletrônica!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-eu-nem-vi-tempo-passar",
