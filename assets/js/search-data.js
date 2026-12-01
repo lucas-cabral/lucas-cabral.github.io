@@ -76,15 +76,15 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-",
+            },{id: "post-no-zap-com-césar-lacerda-o-novo-disco-gal-costa-e-a-crise-mundial",
         
-          title: "",
+          title: "No zap com César Lacerda - O novo disco, Gal Costa e a...",
         
-        description: "",
+        description: "Segunda entrevista do projeto &quot;No zap com&quot;, desenvolvido durante a pandemia.",
         section: "Postagens",
         handler: () => {
           
-            window.location.href = "/blog/2026/2026-12-1-NoZapcomCesarLacerda/";
+            window.location.href = "/blog/2026/NoZapcomCesarLacerda/";
           
         },
       },{id: "post-no-zap-com-babim",
