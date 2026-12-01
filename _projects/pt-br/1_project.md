@@ -5,7 +5,7 @@ title: No zap com...
 description: Série de entrevistas sobre música
 img: assets/img/Babim_Foto3.png
 importance: 1
-category: jornalismo
+category: work
 related_publications: false
 ---
 
