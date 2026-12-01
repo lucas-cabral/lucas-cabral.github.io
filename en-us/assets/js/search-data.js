@@ -76,7 +76,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/en-us/blog/";
               },
-            },{id: "post-no-zap-com-babim",
+            },{id: "post-no-zap-com-césar-lacerda",
+        
+          title: "No zap com César Lacerda",
+        
+        description: "Segunda entrevista do projeto &quot;No zap com&quot;, desenvolvido durante a pandemia.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/en-us/blog/2026/NoZapcomCesarLacerda/";
+          
+        },
+      },{id: "post-no-zap-com-babim",
         
           title: "No zap com Babim",
         
