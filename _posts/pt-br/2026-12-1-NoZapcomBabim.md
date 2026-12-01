@@ -57,7 +57,7 @@ Você falando do Dramalhão eu até esqueci que ele foi feito em 2020 [risos], e
 
 <div class="row mt-3">
     <div class="col-12">
-        {% include video.liquid path="https://www.youtube.com/embed/jNQXAC9IVRw" class="img-fluid rounded z-depth-1" %}
+        {% include video.liquid path="https://www.youtube.com/watch?v=juJXKqPh-dg" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
