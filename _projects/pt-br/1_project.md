@@ -1,26 +1,31 @@
 ---
 page_id: project_1
 layout: page
-title: projeto 1
-description: com imagem de fundo
-img: assets/img/12.jpg
+title: No zap com...
+description: Série de entrevistas sobre música
+img: assets/img/Babim_Foto3.png
 importance: 1
-category: work
-related_publications: true
+category: jornalismo
+related_publications: false
 ---
 
-Cada projeto tem uma bela página de apresentação de recursos.
-É fácil incluir imagens em um formato flexível de grade de 3 colunas.
-Faça suas fotos 1/3, 2/3 ou largura total.
+"No zap com..." foi uma série de entrevistas sobre música durante a pandemia de Covid-19. As entrevistas foram publicadas no extinto portal Aponta Jor. Com o isolamento causado pelos cuidados com o Coronavírus, propus conversas com artistas próximos e distantes, adotando a estética de uma conversa de Whatsapp que me pareceu adequada àquele momento. Infelizmente, na fragilidade dos projetos de jornalismo alternativo, algumas entrevistas foram perdidas. As que encontrei nos meus arquivos estão aqui:
 
-Para dar um plano de fundo ao seu projeto na página do portfólio, basta adicionar a tag img ao front Matter assim:
+<div class="row">
+    <div class="col-sm 6">
+            <a href="https://lucas-cabral.github.io/blog/2026/NoZapcomBabim/">
+            <h2>No zap com Babim</h2>
+            {% include figure.liquid loading="eager" path="assets/img/Babim_Foto1.png" title="No zap com Babim" class="img-fluid rounded z-depth-1" %}
+            </a>
+    </div>
+    <div class="col-sm 6">
+            <a href="https://lucas-cabral.github.io/blog/2026/NoZapcomCesarLacerda/">
+            <h2>No zap com César Lacerda</h2>
+            {% include figure.liquid loading="eager" path="assets/img/Cesar_Foto1.png" title="No zap com Babim" class="img-fluid rounded z-depth-1" %}
+            </a>
+    </div>
+</div>
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
