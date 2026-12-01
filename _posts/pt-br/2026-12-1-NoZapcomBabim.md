@@ -8,8 +8,6 @@ categories: jornalismo
 thumbnail: assets/img/Babim_Foto1.png
 ---
 
-# No zap com Babim
-
 *“No zap com…” é uma coluna de entrevistas sobre música com quem faz música. Conforme dita o contexto, as conversas acontecem por áudios do Whatsapp, o que resulta no que pode ser considerado o pesadelo de muita gente, mas que aqui é matéria-prima: uma conversa repleta de áudios longos. Ao fim, queremos um pequeno recorte da grande colcha de retalhos que é a música independente no Paraná e no Brasil.*
 
 Babim é o projeto musical de Igor Andretti, estudante de psicologia e artista. Conheci Igor no Festival Unicentro da Canção de 2018, em Guarapuava, e desde então tenho a sorte de acompanhar seu trabalho. À época, de cabelos muito longos e com uma voz que dá voltas e varia pelas notas, às vezes trêmula como que quase em choro ao recitar suas letras longas e cheias de metáforas, além de um jeito de tocar que não transparecia seus “apenas” dois anos de prática.
@@ -55,11 +53,7 @@ O Fenata foi um desafio que eu resolvi aceitar. Me mandaram o edital e eu tinha 
 
 Você falando do Dramalhão eu até esqueci que ele foi feito em 2020 [risos], esse ano totalmente conturbado. Eu acho que eu esquecer desse fato vem da ideia de eu sentir que eu fazia pouco. Mas, realmente, olhando desse lado, 2020 foi um ano produtivo. Mas acho que só na questão da execução mesmo. Eu ainda tenho ideias e vontades de fazer muito mais, só que agora não é o momento.
 
-<div class="row mt-3">
-    <div class="col-12">
-        {% include video.liquid path="https://www.youtube.com/watch?v=juJXKqPh-dg" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/juJXKqPh-dg?si=iBeps61aGx0L4ryX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 **E como foi gravar e produzir esses materiais sozinho?**
 
