@@ -14,8 +14,11 @@ César Lacerda é cantor, compositor e instrumentista. Mineiro, nascido em Diama
 
 O músico tem quatro álbuns e se prepara para o lançamento do quinto, teve uma parceria sua com Jorge Mautner gravada na voz de Gal Costa e Maria Bethânia, além de ter canções com diversos artistas da MPB e da cena independente. Nessa conversa, falamos sobre isso e mais um pouco.
 
-![/assets/img/Babim_Foto1.png](/assets/img/Cesar_Foto1.png)
-
+<div class="row mt-3">
+    <div class="col-12">
+        {% include figure.liquid loading="eager" path="assets/img/Cesar_Foto1.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 ***Primeiramente eu queria te agradecer novamente por topar a entrevista e dizer que eu sou um grande fã do teu trabalho! Como você entrou no mundo da música? Quais foram os teus primeiros contatos?***
 
@@ -31,7 +34,11 @@ Então, eu me lembro de compor umas canções quando criança, mas uma coisa bem
 
 Mas com 17 anos eu entro pra Universidade, começo a cursar Bacharelado em Flauta Transversal e aí eu me desligo um pouco dessa ideia da composição. Não que eu tenha deixado de compor, mas eu deixo um pouco de lado a composição e passo a encarar a possibilidade de me tornar um flautista. O fato é que não dá muito certo, porque eu volto a ter muito desejo de compor, volto a intuir que isso seria de fato o meu meio de vida, o meu modo de vida. Aí em 2011, lá no Rio de Janeiro já, eu monto uma banda, que são Elisio Freitas na guitarra, o Cláudio Lima na bateria e o Marcelo Comte no baixo. Com eles eu monto essa banda que vem a ser a banda que me acompanha na produção do *Porquê da voz* que é o meu disco de 2013, meu primeiro disco, que tem produção do Elisio Freitas. Esse é um disco que tem a participação de um monte de instrumentistas, se eu não me engano são quase 40 pessoas que participaram desse disco. E é isso, meu primeiro disco, 2013, *Porquê da voz*.
 
-[https://www.youtube.com/watch?v=F4XQEJfHvak](https://www.youtube.com/watch?v=F4XQEJfHvak)
+<div class="row mt-3">
+    <div class="col-12">
+        {% include video.liquid path="https://www.youtube.com/watch?v=F4XQEJfHvak" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 ***Agora, pulando um pouco no tempo e chegando numa questão que é quase uma curiosidade pessoal: no último álbum da Gal Costa (A pele do futuro) ela gravou uma canção tua com o Jorge Mautner. Qual é a sensação de ter uma canção gravada por Gal Costa, que é uma das maiores cantoras da música brasileira?***
 
@@ -39,7 +46,11 @@ Pois é, Lucas... Essa história é muito especial na minha trajetória. Não ap
 
 E aí, não bastasse tudo isso, é ainda uma parceria com o Jorge Mautner, que é um compositor, um filósofo, escritor, pensador muito instigante na vida nacional e pessoalmente também. Eu me lembro que eu conheci o Mautner por conta do Caetano [Veloso]. Aquele disco Eu não peço desculpa, que se eu não me engano é um disco de 2002, foi um disco que eu ouvi muito, fez muito sentido na minha vida naquele momento. E depois eu me apaixonei pela obra do Mautner, fui ler livros, fui ouvir discos, fui ver entrevistas. Aí quando surgiu, a convite do Marcus Preto, essa oportunidade de musicar o poema do Mautner pra fazer parte do disco da Gal, *A pele do futuro*, sendo um dueto com a Bethânia, tudo isso foi muito incrível, muito grandioso. E até hoje eu tenho um carinho realmente muito especial por essa canção, por esse momento, por esse encontro. Eu me sinto, de fato, a plateia, apesar da música ser minha. Eu me sinto como uma plateia, vibrando pela beleza daquelas vozes soando juntas.
 
-[https://www.youtube.com/watch?v=WJiY1q3O3gs](https://www.youtube.com/watch?v=WJiY1q3O3gs)
+<div class="row mt-3">
+    <div class="col-12">
+        {% include video.liquid path="https://www.youtube.com/watch?v=WJiY1q3O3gs" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 ***Chegando ao hoje: como foi 2020 pra você? Apesar de ter sido um ano em que o mundo e as pessoas pararam, de alguma forma, foi uma ano muito intenso. Como foi pra você? O que você fez em 2020?***
 
@@ -49,14 +60,21 @@ Eu também lancei o clipe de *Isso também vai passar*, que é a canção que ab
 
 Enfim, chegou um momento que a coisa da pandemia foi pegando pra mim. Essa coisa de ficar muito tempo em casa. Já tem, por exemplo, um ano que eu não vejo os meus pais. Estou cumprindo a coisa da pandemia com muita veemência, no sentido de ficar em casa mesmo e tentar daqui de dentro mover as estruturas pra conseguir realizar as coisas. Então nesse processo de ficar em casa, em casa, em casa, eu fiz o meu disco. Que está agora, na sexta-feira, tá indo pra master. Ele tá pronto, eu to super feliz. É um disco bem interessante. Foi a primeira vez que eu produzi um disco meu. É um disco de música eletrônica. Digo eletrônica porque eu fiz o disco todo no telefone celular e, na verdade, não é um disco onde eu toco instrumentos. É um disco em que eu programei todos os instrumentos. Programei as linhas de baixo, os sintetizadores, os pianos, os arranjos de corda, as baterias, enfim. Então é isso, em breve tem disco! E lidar com essa grande questão que foi a pandemia, toda a ansiedade, todo o medo, a insegurança do futuro, então de alguma maneira eu consegui catalisar isso pra produção de um disco.
 
-[https://www.youtube.com/watch?v=6LqOYWxVWus](https://www.youtube.com/watch?v=6LqOYWxVWus)
+<div class="row mt-3">
+    <div class="col-12">
+        {% include video.liquid path="https://www.youtube.com/watch?v=6LqOYWxVWus" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 ***O disco novo já tem uma projeção de data de lançamento?***
 
 Certamente no primeiro semestre, mas ainda não sei exatamente quando. Estou analisando ainda algumas possibilidades a respeito desse lançamento. A pandemia mudou muito tudo. Eu até escrevi um [artigo](https://bravovc.medium.com/pandemia-cultura-e-tecnologia-na-era-da-precariza%C3%A7%C3%A3o-4b34beef8136) recentemente, não sei se você chegou a ler, vou te encaminhar aqui. É um artigo que fala sobre isso, de como a pandemia acelerou certos processos relacionados à tecnologia e o quanto isso pode ser problemático.
 
-![/assets/img/Babim_Foto1.png](/assets/img/Cesar_Foto2.jpg)
-
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6">
+        {% include figure.liquid loading="eager" path="assets/img/Cesar_Foto2.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 ***Obrigado por encaminhar o artigo, eu ainda não cheguei a ler. Mas vou ler, com certeza! Agora, chegando no fim da entrevista, você falou de Isso também vai passar. Confesso que Tudo tudo tudo tudo foi, provavelmente, um dos discos que eu mais ouvi em 2017. E essa música é quase um mantra, e hoje ela realmente tem um outro significado, muito confortante. Mas me parece que, principalmente politicamente, tem algumas coisas que a gente está esperando passar desde 2017, ou antes disso até, e ainda não passaram. Então, nesse sentido, o que você quer que passe hoje? O que você não quer que passe? Como você avalia o Brasil hoje?***
 
@@ -76,12 +94,20 @@ Eu tenho muito desejo de que uma centena de coisas passem e que, finalmente, a g
 
 **Uma frase** – “Há tantas partes diferentes de cada um de nós e há tantos de nós. Se pudermos imaginar o futuro que desejamos, poderemos trabalhar para fazê-lo acontecer. Precisamos das diferentes partes de quem somos para sermos fortes, assim como precisamos uns dos outros e das lutas de cada um para o empoderamento.” (Audre Lorde – Sou sua irmã)
 
-![/assets/img/Babim_Foto1.png](/assets/img/Cesar_Foto3.jpg)
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6">
+        {% include figure.liquid loading="eager" path="assets/img/Cesar_Foto3.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 Ouça *Tudo tudo tudo tudo* de César Lacerda no Spotify:
 
-[https://open.spotify.com/album/3f6fq1aRtP9GpoQgzq5BQj?si=Qbk4aBTXRaODxCVNDZZC_g](https://open.spotify.com/album/3f6fq1aRtP9GpoQgzq5BQj?si=Qbk4aBTXRaODxCVNDZZC_g)
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/3f6fq1aRtP9GpoQgzq5BQj?utm_source=generator&si=3811844d23314560" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 Você pode encontrar César Lacerda no Instagram em @ocesarlacerda
 
-![/assets/img/Babim_Foto1.png](/assets/img/Cesar_Foto4.png)
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6">
+        {% include figure.liquid loading="eager" path="assets/img/Cesar_Foto4.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
