@@ -12,7 +12,7 @@ images:
 
 Criei e mantive o Instagram do projeto de pesquisa LocalJor (Laboratório de Práticas para o Jornalismo Local a Serviço dos Públicos) por algum tempo, desenvolvendo materiais introdutórios sobre a pesquisa, buscando traduzir dados científicos complexos para uma linguagem simples e didática que pudesse ser compreendida pelo público geral.
 
-## Alguns carrosséis produzido:
+## Alguns carrosséis produzidos:
 
 <div class="row mt-3">
 
@@ -61,3 +61,8 @@ Além disso, também concebi e produzi o vídeo abaixo, uma experimentação com
      {% include video.liquid path="assets/video/localjor-gatinhos.mp4" class="img-fluid rounded z-depth-1" controls=true %} 
     </div>
 </div>
+
+Concebi a ideia, escrevi o roteiro, gravei a narração e editei todo o vídeo acima.
+
+Você pode ver o conteúdo diretamente no Instagram: (@localjor)[https://www.instagram.com/localjor?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==].
+
