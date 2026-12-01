@@ -482,9 +482,9 @@ ninja.data = [{
           description: "Série de entrevistas sobre música",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-projeto-2",
-          title: 'projeto 2',
-          description: "um projeto com imagem de fundo e comentários do giscus",
+            },},{id: "projects-narração-de-audiobook-fama",
+          title: 'Narração de audiobook Fama',
+          description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-projeto-3-com-um-nome-bem-longo",
