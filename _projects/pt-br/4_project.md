@@ -12,7 +12,7 @@ Eletrolucas foi um projeto musical "de brincadeira", feito para experimentar no 
 
 <div class="row mt-3 justify-content-center">
       <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" rewind="true">
-      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/1eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+      <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/1eletrolucas.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/2eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/3eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/4eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
