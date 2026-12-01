@@ -53,7 +53,9 @@ O Fenata foi um desafio que eu resolvi aceitar. Me mandaram o edital e eu tinha 
 
 Você falando do Dramalhão eu até esqueci que ele foi feito em 2020 [risos], esse ano totalmente conturbado. Eu acho que eu esquecer desse fato vem da ideia de eu sentir que eu fazia pouco. Mas, realmente, olhando desse lado, 2020 foi um ano produtivo. Mas acho que só na questão da execução mesmo. Eu ainda tenho ideias e vontades de fazer muito mais, só que agora não é o momento.
 
+<div class="row mt-3 justify-content-center">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/juJXKqPh-dg?si=iBeps61aGx0L4ryX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 **E como foi gravar e produzir esses materiais sozinho?**
 
