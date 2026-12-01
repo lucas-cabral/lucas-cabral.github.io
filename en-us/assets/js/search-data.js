@@ -76,7 +76,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/en-us/blog/";
               },
-            },{id: "post-a-post-with-plotly-js",
+            },{id: "post-no-zap-com-babim",
+        
+          title: "No zap com Babim",
+        
+        description: "Primeira entrevista do projeto &quot;No zap com&quot;, desenvolvido durante a pandemia.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/en-us/blog/2026/NoZapcomBabim/";
+          
+        },
+      },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
