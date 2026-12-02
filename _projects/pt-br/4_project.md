@@ -6,6 +6,8 @@ description: EP de música eletrônica!
 img: assets/img/1eletrolucas.png
 importance: 3
 category: fun
+images:
+  slider: true
 ---
 
 Eletrolucas foi um projeto musical "de brincadeira", feito para experimentar no universo da música eletrônica. Também produzi uma identidade visual própria para o EP, para que ele pudesse se diferenciar de todas as coisas que fiz antes. No fim, acho que ficou bem legal.
