@@ -13,6 +13,7 @@ images:
 Eletrolucas foi um projeto musical "de brincadeira", feito para experimentar no universo da música eletrônica. Também produzi uma identidade visual própria para o EP, para que ele pudesse se diferenciar de todas as coisas que fiz antes. No fim, acho que ficou bem legal.
 
 <div class="row mt-3 justify-content-center">
+  <div class="col">
       <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" rewind="true">
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/1eletrolucas.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/2eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
@@ -24,6 +25,7 @@ Eletrolucas foi um projeto musical "de brincadeira", feito para experimentar no 
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/8eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/9eletrolucas.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     </swiper-container>
+  </div>
 </div>
 
 <div class="row mt-3 justify-content-center">
