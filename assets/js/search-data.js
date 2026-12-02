@@ -463,9 +463,9 @@ ninja.data = [{
             },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
           title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "Novidades",},{id: "projects-no-zap-com",
-          title: 'No zap com...',
-          description: "Série de entrevistas sobre música",
+          section: "Novidades",},{id: "projects-project-1",
+          title: 'project 1',
+          description: "with background image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-narração-de-audiobook-fama",
@@ -508,6 +508,11 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/9_project/";
+            },},{id: "projects-no-zap-com",
+          title: 'No zap com...',
+          description: "Série de entrevistas sobre música",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/nozapcom/";
             },},{
         id: 'social-cv',
         title: 'CV',

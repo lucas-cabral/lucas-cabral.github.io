@@ -508,6 +508,11 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/9_project/";
+            },},{id: "projects-no-zap-com",
+          title: 'No zap com...',
+          description: "Série de entrevistas sobre música",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/nozapcom/";
             },},{
         id: 'social-cv',
         title: 'CV',
