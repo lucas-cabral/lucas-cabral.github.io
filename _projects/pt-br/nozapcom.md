@@ -1,10 +1,10 @@
 ---
-page_id: project_1
+page_id: no_zap_com
 layout: page
 title: No zap com...
 description: Série de entrevistas sobre música
 img: assets/img/nozap.png
-importance: 1
+importance: 2
 category: work
 related_publications: false
 ---
