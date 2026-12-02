@@ -488,9 +488,9 @@ ninja.data = [{
           description: "Single com duas músicas!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
+            },},{id: "projects-projeto-6",
+          title: 'projeto 6',
+          description: "um projeto sem imagem",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-localjor-no-instagram",
