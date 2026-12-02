@@ -13,6 +13,7 @@ images:
 "Eu nem vi tempo passar" é um single com duas músicas. Todo o processo, da composição ao lançamento, foi feito por mim. Produzi um encarte digital com as letras para o lançamento.
 
 <div class="row mt-3 justify-content-center">
+    <div class="col">
       <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" rewind="true">
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/encarte1.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/encarte2.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
@@ -21,9 +22,12 @@ images:
       <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/encarte5.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     </swiper-container>
 </div>
+</div>
 
 <div class="row mt-3 justify-content-center">
+    <div class="col">
        {% include video.liquid path="assets/video/passarinho.mp4" class="img-fluid rounded z-depth-1" controls=true %}
+</div>
 </div>
 
 As canções estão disponíveis aqui:
