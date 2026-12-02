@@ -150,6 +150,37 @@
         "Programação e software livre",
         "Produção e edição de fotos e vídeos"
       ]
+    },
+    {
+      "name": "Conteúdo e redes",
+      "level": "Graduação em Jornalismo",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Planejamento, redação e publicação de conteúdo",
+        "Gestão de redes sociais",
+        "Meta Business Suite",
+        "Mailchimp/Substack",
+        "YouTube Studio/Google Analytics"
+      ]
+    },
+    {
+      "name": "Design e edição",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Affinity, suíte Adobe, Canva",
+        "Produção e edição de foto, áudio e vídeo",
+        "Diagramação editorial"
+      ]
+    },
+    {
+      "name": "Sites",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Desenvolvimento e manutenção de sites",
+        "Wordpress",
+        "OJS",
+        "Software livre"
+      ]
     }
   ],
   "languages": [
