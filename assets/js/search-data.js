@@ -89,7 +89,18 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/books/living_as_a_bird/";
-            },},{id: "projects-narração-de-audiobook-fama",
+            },},{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
+          description: "",
+          section: "Novidades",},{id: "news-um-anúncio-longo-com-detalhes",
+          title: 'Um anúncio longo com detalhes',
+          description: "",
+          section: "Novidades",handler: () => {
+              window.location.href = "/news/announcement_2/";
+            },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
+          title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
+          description: "",
+          section: "Novidades",},{id: "projects-narração-de-audiobook-fama",
           title: 'Narração de audiobook Fama',
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
