@@ -64,5 +64,5 @@ Além disso, também concebi e produzi o vídeo abaixo, uma experimentação com
 
 Concebi a ideia, escrevi o roteiro, gravei a narração e editei todo o vídeo acima.
 
-Você pode ver o conteúdo diretamente no Instagram: (@localjor)[https://www.instagram.com/localjor?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==].
+Você pode ver o conteúdo diretamente no Instagram: [@localjor](https://www.instagram.com/localjor?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==).
 
