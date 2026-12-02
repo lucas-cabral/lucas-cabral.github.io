@@ -1,200 +1,241 @@
+```json
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Lucas Santos Carmo Cabral",
+    "label": "Journalist and Researcher",
     "image": "",
-    "email": "albert@einstein.de",
-    "phone": "(912) 123-4567",
-    "url": "https://george-gca.github.io/multi-language-al-folio/",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "lcabral.98@gmail.com",
+    "url": "https://lucas-cabral.github.io/",
+    "summary": "PhD candidate and Master's graduate in Journalism",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Florianópolis",
+      "countryCode": "BR",
+      "region": "Santa Catarina"
     },
     "profiles": [
       {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
+        "network": "Instagram",
+        "username": "luzzca",
+        "url": "https://instagram.com/luzzca"
       }
     ]
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "url": "https://example.com",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity"]
+      "name": "Center for Studies and Research in Engineering and Civil Defense (Ceped/UFSC)",
+      "position": "Copy Editor",
+      "startDate": "2022-01-01",
+      "endDate": "2023-01-01",
+      "summary": "Proofreading and editing educational materials for public-sector courses (Enap and federal ministries)."
+    },
+    {
+      "name": "UFSC Innovation Office (Sinova/UFSC)",
+      "position": "Journalism Fellow",
+      "startDate": "2022-01-01",
+      "endDate": "2023-01-01",
+      "summary": "Researching and writing institutional news stories. Content production and social media management."
     }
   ],
   "volunteer": [
     {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "url": "https://example.com",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "organization": "International Journal of Folkcommunication",
+      "position": "Editorial Assistant",
+      "url": "https://revistas.uepg.br/index.php/folkcom/",
+      "startDate": "2020-01-01",
+      "endDate": "2022-06-01",
+      "summary": "Proofreading and layout of academic articles, and website management using the Open Journal Systems (OJS) platform.",
+      "highlights": ["Conversion of six journal issues to XML-JATS format"]
+    },
+    {
+      "organization": "Brazilian Journal of Journalism Education",
+      "position": "Editorial Assistant",
+      "url": "https://rebej.abejor.org.br/index.php/rebej",
+      "startDate": "2021-01-01",
+      "endDate": "2022-06-01",
+      "summary": "Proofreading and layout of academic articles, and website management using the OJS platform."
     }
   ],
   "education": [
     {
-      "institution": "University of Zurich, Zurich, Switzerland",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Software Development",
+      "institution": "Federal University of Santa Catarina, Florianópolis, Brazil",
+      "url": "https://www.ufsc.br",
+      "area": "Journalism",
       "studyType": "PhD",
-      "startDate": "1905-01-01",
-      "endDate": "1905-01-01",
-      "score": "10",
-      "courses": ["Theory of Relativity"]
+      "startDate": "2022-01-01",
+      "endDate": "Present"
+    },
+    {
+      "institution": "State University of Ponta Grossa, Ponta Grossa, Brazil",
+      "url": "https://www.uepg.br",
+      "area": "Journalism",
+      "studyType": "Master's Degree",
+      "startDate": "2020-01-01",
+      "endDate": "2022-06-01"
     }
   ],
   "awards": [
     {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "title": "1st Place - Composition Category",
+      "date": "2017-01-01",
+      "awarder": "Unicentro Song Festival (FUCA) - UNICENTRO • 2017",
+      "summary": "First place with the song \"Ensaios Fotográficos\"."
+    },
+    {
+      "title": "2nd Place - Composition Category",
+      "date": "2019-01-01",
+      "awarder": "Unicentro Song Festival (FUCA) - UNICENTRO • 2019",
+      "summary": "Second place with the song \"Constantemente Contato\"."
+    },
+    {
+      "title": "Best Composition - People's Choice Award",
+      "date": "2021-01-01",
+      "awarder": "University Song Festival (FUC) - UEPG • 2021",
+      "summary": "People's Choice Award for the song \"Constantemente Contato\"."
+    },
+    {
+      "title": "3rd Place - Municipal Photography Competition",
+      "date": "2018-01-01",
+      "awarder": "Ponta Grossa Municipal Cultural Foundation",
+      "url": "https://www.flickr.com/photos/140404209@N02/46309968402/",
+      "summary": "Award-winning photograph in the first Municipal Photography Competition held in Ponta Grossa."
     }
   ],
   "certificates": [
     {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
+      "name": "Academic Writing in English",
+      "date": "2020-01-01",
+      "issuer": "Federal University of Paraná",
       "icon": "fa-solid fa-location-dot"
     },
     {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
+      "name": "Platform Cooperativism: New Models for the Future of the Economy",
+      "date": "2022-01-01",
+      "issuer": "Institute for Technology and Society (ITS Rio), Brazil",
       "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-envelope"
-    },
-    {
-      "name": "Quantum Cryptography",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-hashtag"
-    },
-    {
-      "name": "Quantum Communication",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-calendar"
-    },
-    {
-      "name": "Quantum Teleportation",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-clipboard-check"
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrody/namik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "O que conecta os públicos ao jornalismo local: um survey sobre interesses em Florianópolis.",
+      "publisher": "Estudos de Jornalismo e Mídia",
+      "releaseDate": "2026",
+      "url": "https://periodicos.ufsc.br/index.php/jornalismo/article/view/108302",
+      "summary": "The article reports the results of a survey with a representative sample of the population of Florianópolis (N = 604), conducted in 2024 to assess reasons for news consumption, topics considered most interesting and those missing from coverage, habits and information sources accessed, reasons for abandoning news, alternatives for sustainability and funding from the public, and engagement in journalism. It represents a methodological step in a broader study that seeks to identify elements for establishing models of social governance for local journalism, capable of fostering a sense of community and a shared reality (the commons) as an antidote to extremism. The results suggest a new way of understanding the relationship between the public and local journalism, focusing on individual and social motivations rather than media characteristics, which can be strengthened through greater attention to topics of interest. However, the data point to a scenario of low participation in journalism, especially in funding initiatives."
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "Financiamento de portais digitais nos quase desertos de notícias de Santa Catarina: análise a partir do Atlas da Notícia (2024).",
+      "publisher": "Estudos em Comunicação",
+      "releaseDate": "2025",
+      "url": "https://doi.org/10.25768/1646-4974n41v2a02",
+      "summary": "Amid the crisis in traditional media funding models, organizations need to seek new ways to remain sustainable in a scenario in which journalism is losing its leading role as the primary advertising destination to social networks and programmatic advertising. To understand how these changes affect local journalism, we analyze the funding models of digital news outlets in near-news deserts in the Brazilian state of Santa Catarina. Despite being the fifth state in the country with the highest number of news outlets, 197 of Santa Catarina's 295 municipalities (66.78%) are classified as news deserts or near-news deserts. In an exploratory study cross-referencing data from Atlas da Notícia v.6 (Projor, 2024), we identified 11 exclusively digital news outlets in ten municipalities classified as near-news deserts. Our analysis identified funding methods such as traditional advertising, government advertising, donation requests, and affiliate links. These findings contrast with our hypothesis that, amid a crisis, local journalism would adopt unconventional funding strategies, while offering clues about possible sustainability trends for news outlets in areas with low journalistic information density."
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "Book Review: Local journalism: Critical perspectives on the provincial newspaper",
+      "publisher": "Journalism",
+      "releaseDate": "2025",
+      "url": "https://doi.org/10.1177/14648849251337539"
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
+      "name": "Journalism",
+      "level": "PhD Candidate",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Journalism Theory",
+        "Local Journalism",
+        "Teaching and supervision",
+        "Event organization and project coordination",
+        "Journalistic research and writing",
+        "Website development and maintenance",
+        "Programming and open-source software",
+        "Photo and video production and editing"
+      ]
+    },
+    {
+      "name": "Content and Social Media",
+      "level": "Bachelor's Degree in Journalism",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Content planning, writing, and publishing",
+        "Social media management",
+        "Meta Business Suite",
+        "Mailchimp/Substack",
+        "YouTube Studio/Google Analytics"
+      ]
+    },
+    {
+      "name": "Design and Editing",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Affinity, Adobe Creative Suite, Canva",
+        "Photo, audio, and video production and editing",
+        "Editorial layout and design"
+      ]
+    },
+    {
+      "name": "Websites",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Website development and maintenance",
+        "WordPress",
+        "OJS",
+        "Open-source software"
       ]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
+      "language": "Portuguese",
+      "fluency": "Native",
       "icon": ""
     },
     {
       "language": "English",
       "fluency": "Fluent",
       "icon": ""
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate",
+      "icon": ""
     }
   ],
   "interests": [
     {
-      "name": "Physics",
+      "name": "Music",
       "icon": "fa-solid fa-tag",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Songwriting",
+        "Music recording and production",
+        "Lyric translation",
+        "Acoustic guitar"
+      ]
+    },
+    {
+      "name": "Literature",
+      "icon": "fa-solid fa-tag",
+      "keywords": [
+        "Writing and proofreading",
+        "Poetry",
+        "Poetry translation",
+        "Publishing and editorial work"
       ]
     }
   ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    },
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    }
-  ],
+  
   "projects": [
     {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01",
-      "url": "https://example.com"
+      "name": "Laboratory of Practices for Local Journalism at the Service of the Public",
+      "summary": "Member of LocalJor, a research project that investigates the relationship between local journalism and its audiences, while developing methods for diagnosing local media landscapes and creating viable newspapers that serve the needs of the population.",
+      "highlights": [
+        "Local Journalism",
+        "Journalism Crisis"
+      ],
+      "startDate": "2022-01-01",
+      "endDate": "Present",
+      "url": "https://localjor.paginas.ufsc.br/"
     }
   ]
 }
+```
