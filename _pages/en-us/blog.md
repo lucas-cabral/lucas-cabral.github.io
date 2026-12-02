@@ -3,8 +3,8 @@ page_id: blog
 layout: default
 permalink: /blog/
 title: blog
-blog_name: al-folio in english
-description: a simple whitespace theme for academics
+blog_name: blog
+description: blog and projects archive
 nav: true
 nav_order: 1
 pagination:
