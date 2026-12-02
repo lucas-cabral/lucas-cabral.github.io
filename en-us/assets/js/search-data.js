@@ -22,7 +22,7 @@ ninja.data = [{
     },
   },{id: "nav-blog",
           title: "blog",
-          description: "a simple whitespace theme for academics",
+          description: "blog and projects archive",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/blog/";
@@ -36,14 +36,14 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "Portfolio with personal and professional projects.",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/projects/";
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "My CV.",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/cv/";
