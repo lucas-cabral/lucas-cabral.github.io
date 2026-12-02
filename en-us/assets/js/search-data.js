@@ -508,6 +508,11 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/9_project/";
+            },},{id: "projects-narração-de-audiobook-fama",
+          title: 'Narração de audiobook Fama',
+          description: "Narração do livro Fama, de Lauan Brito",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/audiobookfama/";
             },},{id: "projects-no-zap-com",
           title: 'No zap com...',
           description: "Série de entrevistas sobre música",

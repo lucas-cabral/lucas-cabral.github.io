@@ -468,9 +468,9 @@ ninja.data = [{
           description: "with background image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-narração-de-audiobook-fama",
-          title: 'Narração de audiobook Fama',
-          description: "Narração do livro Fama, de Lauan Brito",
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-project-3-with-very-long-name",
@@ -508,6 +508,11 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/9_project/";
+            },},{id: "projects-narração-de-audiobook-fama",
+          title: 'Narração de audiobook Fama',
+          description: "Narração do livro Fama, de Lauan Brito",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/audiobookfama/";
             },},{id: "projects-no-zap-com",
           title: 'No zap com...',
           description: "Série de entrevistas sobre música",
