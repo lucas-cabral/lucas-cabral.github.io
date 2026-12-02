@@ -478,9 +478,9 @@ ninja.data = [{
           description: "a project that redirects to another website",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-eletrolucas",
-          title: 'Eletrolucas',
-          description: "EP de música eletrônica!",
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-eu-nem-vi-tempo-passar",
@@ -513,6 +513,11 @@ ninja.data = [{
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/audiobookfama/";
+            },},{id: "projects-eletrolucas",
+          title: 'Eletrolucas',
+          description: "EP de música eletrônica!",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/eletrolucas/";
             },},{id: "projects-no-zap-com",
           title: 'No zap com...',
           description: "Série de entrevistas sobre música",
