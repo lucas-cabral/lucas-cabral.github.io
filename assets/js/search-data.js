@@ -100,21 +100,16 @@ ninja.data = [{
             },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
           title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "Novidades",},{id: "projects-eletrolucas",
-          title: 'Eletrolucas',
-          description: "EP de música eletrônica!",
-          section: "Projetos",handler: () => {
-              window.location.href = "/projects/eletrolucas/";
-            },},{id: "projects-narração-de-audiobook-fama",
+          section: "Novidades",},{id: "projects-narração-de-audiobook-fama",
           title: 'Narração de audiobook Fama',
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/audiobookfama/";
-            },},{id: "projects-clipe-você-me-dá-uma-vontade-de-chorar",
-          title: 'Clipe - Você me dá uma vontade de chorar',
-          description: "Lyric video animado.",
+            },},{id: "projects-eletrolucas",
+          title: 'Eletrolucas',
+          description: "EP de música eletrônica!",
           section: "Projetos",handler: () => {
-              window.location.href = "/projects/clipevocemeda/";
+              window.location.href = "/projects/eletrolucas/";
             },},{id: "projects-eu-nem-vi-tempo-passar",
           title: 'Eu nem vi tempo passar',
           description: "Single com duas músicas!",
@@ -130,6 +125,11 @@ ninja.data = [{
           description: "Série de entrevistas sobre música",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/nozapcom/";
+            },},{id: "projects-clipe-você-me-dá-uma-vontade-de-chorar",
+          title: 'Clipe - Você me dá uma vontade de chorar',
+          description: "Lyric video animado.",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/clipevocemeda/";
             },},{
         id: 'social-cv',
         title: 'CV',

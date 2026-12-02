@@ -100,36 +100,36 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-eletrolucas",
+          section: "News",},{id: "projects-fama-audiobook-narration",
+          title: 'Fama Audiobook Narration',
+          description: "Fama, by Lauan Brito, Audiobook Narration",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/audiobookfama/";
+            },},{id: "projects-eletrolucas",
           title: 'Eletrolucas',
           description: "Electronic music EP!",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/eletrolucas/";
-            },},{id: "projects-narração-de-audiobook-fama",
-          title: 'Narração de audiobook Fama',
-          description: "Narração do livro Fama, de Lauan Brito",
+            },},{id: "projects-eu-nem-vi-tempo-passar",
+          title: 'Eu nem vi tempo passar',
+          description: "Two-track single!",
           section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/audiobookfama/";
+              window.location.href = "/en-us/projects/eunemvitempopassar/";
+            },},{id: "projects-localjor-on-instagram",
+          title: 'LocalJor on Instagram',
+          description: "Creation of the visual identity for the LocalJor research project&#39;s digital presence.",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/localjor/";
+            },},{id: "projects-on-whatsapp-with",
+          title: 'On WhatsApp with...',
+          description: "Interviews about music",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/nozapcom/";
             },},{id: "projects-clipe-você-me-dá-uma-vontade-de-chorar",
           title: 'Clipe - Você me dá uma vontade de chorar',
           description: "Lyric video animado.",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/clipevocemeda/";
-            },},{id: "projects-eu-nem-vi-tempo-passar",
-          title: 'Eu nem vi tempo passar',
-          description: "Single com duas músicas!",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/eunemvitempopassar/";
-            },},{id: "projects-localjor-no-instagram",
-          title: 'LocalJor no Instagram',
-          description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/localjor/";
-            },},{id: "projects-no-zap-com",
-          title: 'No zap com...',
-          description: "Série de entrevistas sobre música",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/nozapcom/";
             },},{
         id: 'social-cv',
         title: 'CV',
