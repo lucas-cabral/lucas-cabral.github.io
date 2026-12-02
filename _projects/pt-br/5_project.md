@@ -20,6 +20,10 @@ category: fun
     </swiper-container>
 </div>
 
+<div class="row mt-3 justify-content-center">
+       {% include video.liquid path="assets/video/passarinho.mp4" class="img-fluid rounded z-depth-1" controls=true %}
+</div>
+
 As canções estão disponíveis aqui:
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/5jcTqoOXmvoDrdczcNXqqL?utm_source=generator&si=818aba2b619c4f5f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
