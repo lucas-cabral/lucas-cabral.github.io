@@ -513,6 +513,11 @@ ninja.data = [{
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/audiobookfama/";
+            },},{id: "projects-clipe-você-me-dá-uma-vontade-de-chorar",
+          title: 'Clipe - Você me dá uma vontade de chorar',
+          description: "Lyric video animado.",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/clipevocemeda/";
             },},{id: "projects-eletrolucas",
           title: 'Eletrolucas',
           description: "EP de música eletrônica!",
