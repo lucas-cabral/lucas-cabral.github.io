@@ -89,7 +89,10 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/en-us/books/living_as_a_bird/";
-            },},{id: "news-a-long-announcement-with-details",
+            },},{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
+          description: "",
+          section: "News",},{id: "news-a-long-announcement-with-details",
           title: 'A long announcement with details',
           description: "",
           section: "News",handler: () => {
