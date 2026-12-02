@@ -356,7 +356,7 @@ ninja.data = [{
         section: "Postagens",
         handler: () => {
           
-            window.location.href = "/assets/pdf/en-us/example_pdf.pdf";
+            window.location.href = "/assets/pdf/pt-br/example_pdf.pdf";
           
         },
       },{id: "post-a-post-with-diagrams",
