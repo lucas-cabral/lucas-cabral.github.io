@@ -84,26 +84,13 @@ ninja.data = [{
             window.location.href = "/blog/2026/NoZapcomBabim/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "books-living-as-a-bird",
+      },{id: "books-living-as-a-bird",
           title: 'Living as a bird',
           description: "",
           section: "",handler: () => {
               window.location.href = "/books/living_as_a_bird/";
-            },},{id: "news-um-anúncio-simples-em-uma-linha",
-          title: 'Um anúncio simples em uma linha.',
-          description: "",
-          section: "Novidades",},{id: "news-um-anúncio-longo-com-detalhes",
-          title: 'Um anúncio longo com detalhes',
-          description: "",
-          section: "Novidades",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
-          title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
           section: "Novidades",},{id: "projects-narração-de-audiobook-fama",
           title: 'Narração de audiobook Fama',

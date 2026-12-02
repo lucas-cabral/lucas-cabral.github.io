@@ -84,24 +84,11 @@ ninja.data = [{
             window.location.href = "/en-us/blog/2026/NoZapcomBabim/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "",handler: () => {
-              window.location.href = "/en-us/books/the_godfather/";
-            },},{id: "books-living-as-a-bird",
+      },{id: "books-living-as-a-bird",
           title: 'Living as a bird',
           description: "",
           section: "",handler: () => {
               window.location.href = "/en-us/books/living_as_a_bird/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/en-us/news/announcement_2/";
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
