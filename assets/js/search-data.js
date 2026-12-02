@@ -414,11 +414,11 @@ ninja.data = [{
             window.location.href = "/blog/2015/math/";
           
         },
-      },{id: "post-uma-postagem-com-código",
+      },{id: "post-a-post-with-code",
         
-          title: "uma postagem com código",
+          title: "a post with code",
         
-        description: "um exemplo de uma postagem em um blog com código",
+        description: "an example of a blog post with some code",
         section: "Postagens",
         handler: () => {
           
