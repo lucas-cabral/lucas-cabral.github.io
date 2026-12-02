@@ -9,7 +9,7 @@ images:
   slider: true
 ---
 
-Criei e mantive o Instagram do projeto de pesquisa LocalJor (Laboratório de Práticas para o Jornalismo Local a Serviço dos Públicos) por algum tempo, desenvolvendo materiais introdutórios sobre a pesquisa, buscando traduzir dados científicos complexos para uma linguagem simples e didática que pudesse ser compreendida pelo público geral.
+Criei e mantive o Instagram do projeto de pesquisa LocalJor (Laboratório de Práticas para o Jornalismo Local a Serviço dos Públicos), desenvolvendo materiais introdutórios sobre a pesquisa, buscando traduzir dados científicos complexos para uma linguagem simples e didática que pudesse ser compreendida pelo público geral.
 
 ## Alguns carrosséis produzidos:
 
@@ -51,7 +51,7 @@ Criei e mantive o Instagram do projeto de pesquisa LocalJor (Laboratório de Pr�
 
 </div>
 
-## Testes com vídeos
+## Formatos de vídeo para divulgação científica
 
 Além disso, também concebi e produzi o vídeo abaixo, uma experimentação com formatos populares no Instagram para pensar a divulgação científica:
 
