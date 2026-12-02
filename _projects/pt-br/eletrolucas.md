@@ -1,10 +1,10 @@
 ---
-page_id: project_4
+page_id: eletrolucas
 layout: page
 title: Eletrolucas
 description: EP de música eletrônica!
 img: assets/img/1eletrolucas.png
-importance: 3
+importance: 1
 category: fun
 images:
   slider: true
