@@ -89,6 +89,11 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/en-us/books/the_godfather/";
+            },},{id: "books-living-as-a-bird",
+          title: 'Living as a bird',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/en-us/books/living_as_a_bird/";
             },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
