@@ -483,9 +483,9 @@ ninja.data = [{
           description: "another without an image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/4_project/";
-            },},{id: "projects-eu-nem-vi-tempo-passar",
-          title: 'Eu nem vi tempo passar',
-          description: "Single com duas músicas!",
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/5_project/";
             },},{id: "projects-project-6",
@@ -518,6 +518,11 @@ ninja.data = [{
           description: "EP de música eletrônica!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/eletrolucas/";
+            },},{id: "projects-eu-nem-vi-tempo-passar",
+          title: 'Eu nem vi tempo passar',
+          description: "Single com duas músicas!",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/eunemvitempopassar/";
             },},{id: "projects-localjor-no-instagram",
           title: 'LocalJor no Instagram',
           description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",

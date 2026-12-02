@@ -518,6 +518,11 @@ ninja.data = [{
           description: "EP de música eletrônica!",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/eletrolucas/";
+            },},{id: "projects-eu-nem-vi-tempo-passar",
+          title: 'Eu nem vi tempo passar',
+          description: "Single com duas músicas!",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/eunemvitempopassar/";
             },},{id: "projects-localjor-no-instagram",
           title: 'LocalJor no Instagram',
           description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",
