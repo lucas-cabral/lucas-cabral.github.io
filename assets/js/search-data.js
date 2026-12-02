@@ -55,13 +55,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
-          section: "Menu de navegação",
-          handler: () => {
-            window.location.href = "/people/";
-          },
         },{id: "dropdown-estante-de-livros",
               title: "estante de livros",
               description: "",
