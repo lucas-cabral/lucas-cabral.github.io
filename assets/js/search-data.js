@@ -473,9 +473,9 @@ ninja.data = [{
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/2_project/";
-            },},{id: "projects-projeto-3-com-um-nome-bem-longo",
-          title: 'projeto 3 com um nome bem longo',
-          description: "um projeto que redireciona pra outro website",
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-eletrolucas",
@@ -488,9 +488,9 @@ ninja.data = [{
           description: "Single com duas músicas!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/5_project/";
-            },},{id: "projects-projeto-6",
-          title: 'projeto 6',
-          description: "um projeto sem imagem",
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-localjor-no-instagram",
