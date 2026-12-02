@@ -6,7 +6,6 @@ importance: 1
 category: work
 img: assets/img/post1-1.png
 images:
-  compare: true
   slider: true
 ---
 
