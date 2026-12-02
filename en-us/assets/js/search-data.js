@@ -463,7 +463,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-narração-de-audiobook-fama",
+          section: "News",},{id: "projects-eletrolucas",
+          title: 'Eletrolucas',
+          description: "Electronic music EP!",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/eletrolucas/";
+            },},{id: "projects-narração-de-audiobook-fama",
           title: 'Narração de audiobook Fama',
           description: "Narração do livro Fama, de Lauan Brito",
           section: "Projects",handler: () => {
@@ -473,11 +478,6 @@ ninja.data = [{
           description: "Lyric video animado.",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/clipevocemeda/";
-            },},{id: "projects-eletrolucas",
-          title: 'Eletrolucas',
-          description: "EP de música eletrônica!",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/eletrolucas/";
             },},{id: "projects-eu-nem-vi-tempo-passar",
           title: 'Eu nem vi tempo passar',
           description: "Single com duas músicas!",
