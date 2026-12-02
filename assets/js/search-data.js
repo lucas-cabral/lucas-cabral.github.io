@@ -493,9 +493,9 @@ ninja.data = [{
           description: "a project with no image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/6_project/";
-            },},{id: "projects-localjor-no-instagram",
-          title: 'LocalJor no Instagram',
-          description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",
+            },},{id: "projects-project-7",
+          title: 'project 7',
+          description: "with background image",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/7_project/";
             },},{id: "projects-project-8",
@@ -518,6 +518,11 @@ ninja.data = [{
           description: "EP de música eletrônica!",
           section: "Projetos",handler: () => {
               window.location.href = "/projects/eletrolucas/";
+            },},{id: "projects-localjor-no-instagram",
+          title: 'LocalJor no Instagram',
+          description: "Criação de identidade para a presença digital do projeto de pesquisa LocalJor",
+          section: "Projetos",handler: () => {
+              window.location.href = "/projects/localjor/";
             },},{id: "projects-no-zap-com",
           title: 'No zap com...',
           description: "Série de entrevistas sobre música",
