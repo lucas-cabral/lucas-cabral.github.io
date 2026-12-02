@@ -62,7 +62,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/en-us/blog/";
               },
-            },{id: "post-no-zap-com-césar-lacerda-o-novo-disco-gal-costa-e-a-crise-mundial",
+            },{id: "post-about-this-website",
+        
+          title: "About this website",
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/en-us/blog/2026/post_1/";
+          
+        },
+      },{id: "post-no-zap-com-césar-lacerda-o-novo-disco-gal-costa-e-a-crise-mundial",
         
           title: "No zap com César Lacerda - O novo disco, Gal Costa e a...",
         
