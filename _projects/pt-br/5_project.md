@@ -6,6 +6,8 @@ description: Single com duas músicas!
 img: assets/img/encarte1.png
 importance: 3
 category: fun
+images:
+  slider: true
 ---
 
 "Eu nem vi tempo passar" é um single com duas músicas. Todo o processo, da composição ao lançamento, foi feito por mim. Produzi um encarte digital com as letras para o lançamento.
